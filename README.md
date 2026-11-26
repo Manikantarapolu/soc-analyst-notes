@@ -76,8 +76,8 @@ New SOC notes are added after each TryHackMe module is finished.
 ## Links
 
 - TryHackMe: [tryhackme.com/p/manikantarapolu9](https://tryhackme.com/p/manikantarapolu9)
-- GitHub: [github.com/Mani-pentest/soc-analyst-notes](https://github.com/Mani-pentest/soc-analyst-notes)
-- Phishing project: [github.com/Mani-pentest/phishing-email-investigation](https://github.com/Mani-pentest/phishing-email-investigation)
+- GitHub: [github.com/Manikantarapolu/soc-analyst-notes](https://github.com/Manikantarapolu/soc-analyst-notes)
+- Phishing project: [github.com/Manikantarapolu/phishing-email-investigation](https://github.com/Manikantarapolu/phishing-email-investigation)
 
 ## Contact
 
